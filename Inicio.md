@@ -6,7 +6,7 @@ Esta guía explicará cómo publicar artículos en el blog.
 
 Toda persona que vaya a publicar un artículo en el blog debe ser primero registrada como autor por medio de crearle un archivo en directorio llamado `_authors`. 
 
-El archivo tendra el formato:
+El nombre del archivo seguirá el siguiente patrón:
 
 ```text
 nombrecorto.md
