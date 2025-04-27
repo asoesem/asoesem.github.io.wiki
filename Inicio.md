@@ -12,7 +12,7 @@ El nombre del archivo seguirá el siguiente patrón:
 nombrecorto.md
 ```
 
-Donde "nombre corto" es el nombre del usuario. Se recomienda usar la primera letra del nombre y su apellido. Por ejemplo, para una autora llamado María Brenes, su nombre de usuario sería `mbrenes`. 
+Donde "nombre corto" es el nombre del usuario. Se recomienda usar la primera letra del nombre y su apellido, para evitar conflictos de nombres en el futuro con personas que tengan nombres iguales. Por ejemplo, para una autora llamada María Brenes, su nombre de usuario sería `mbrenes`. 
 
 No use letras tildadas (á,é,í,ó,ú), la letra ñ, o caracteres especiales en el nombre de este archivo. Esto es importante porque el nombre del usuario será parte del URL para acceder a la página del autor. Por ejemplo:
 
@@ -33,12 +33,11 @@ Investigadora de la Escuela de la Matemática.
 
 Donde:
 
-* `username`: nombre corto del autor (se recomienda usar la primera letra del nombre seguida del apellido).
-* `nombre`: nombre del autor.
-* `image`: fotografía del autor o, en su defecto, alguna clase de avatar que desee usar para representarlo en los artículos. La imagen debe ser de 400 x 400 píxeles.
+* `username` (requerido): nombre corto del autor. Debe corresponder con el nombre del archivo. Se recomienda usar la primera letra del nombre seguida del apellido.
+* `nombre` (requerido): nombre del autor.
+* `image` (requerido): fotografía del autor o, en su defecto, alguna clase de avatar que desee usar para representarlo en los artículos. La imagen debe ser de 400 x 400 píxeles.
 
 La descripción se escribe en markdown y debe ser de una sola oración.
-
 
 # Crear Nuevo Artículo
 
