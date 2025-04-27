@@ -2,9 +2,9 @@
 
 Esta guía explicará cómo publicar artículos en el blog.
 
-# Registrar un Nuevo Autor
+# Registrar un nuevo autor
 
-Toda persona que vaya a publicar un artículo en el blog debe ser primero registrada como autor por medio de crearle un archivo de markdown (extensión `.md`) con su nombre en directorio llamado `_authors`. 
+Toda persona que vaya a publicar un artículo en el blog debe ser primero registrada como autor por medio de crearle un archivo de markdown (extensión `.md`) con su nombre de usuario en el directorio llamado `_authors`. 
 
 El nombre del archivo seguirá el siguiente patrón:
 
@@ -89,7 +89,7 @@ Todo artículo comienza con una sección de metadatos, conocida como el front ma
 * `comments` (opcional): si el artículo debería aceptar comentarios de los lectores, cambia su valor a: true
 * `share` (opcional): si el artículo debería mostrar botones para compartir el artículo en redes sociales, cambia su valor a true.
 
-### Ejemplo de Frontmatter
+### Ejemplo de front matter
 
 ```yaml
 ---
