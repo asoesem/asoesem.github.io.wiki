@@ -22,6 +22,8 @@ https://asoesem.org/autores/mbrenes
 
 Entonces, si el apellido de la persona contiene letras con tilde, reemplácelas por letras sin tilde. O si tiene una letra ñ, reemplácela por una n. Por ejemplo, para el autor llamado Marcos Castañeda define su usuario como `mcastaneda`, y para la autora llamada Laura Víquez, defina su usuario como `lviquez`.
 
+### Front matter
+
 El archivo de autor contendrá algunos metadatos en su front matter y una breve descripción del autor. Por ejemplo, el archivo `mbrenes.md` luciría como se muestra a continuación:
 
 ```yaml
