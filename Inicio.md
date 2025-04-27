@@ -89,9 +89,12 @@ Todo artículo comienza con una sección de metadatos, conocida como el front ma
 * `tags` (requerido): una lista de etiquetas, separadas por comas, y que representan las categorías del artículo.
 * `toc` (opcional): si deseas que el artículo tenga índice de contenidos, define su valor a: true.
 * `commissions` (opcional): una lista de comisiones a las que pertenece el artículo.
-* `featured` (opcional): si el artículo debería aparecer en la página principal de asoesem.org cambia su valor a: true
+* `featured` (opcional): si el artículo es destacado (debería aparecer en la página principal de asoesem.org) cambia su valor a: true
 * `comments` (opcional): si el artículo debería aceptar comentarios de los lectores, cambia su valor a: true
 * `share` (opcional): si el artículo debería mostrar botones para compartir el artículo en redes sociales, cambia su valor a true.
+* `video_embed` (opcional): si el artículo es un video de YouTube, en esta propiedad colocas el URL embebible del video.
+
+Omitir los valores opcionales es el equivalente a definirlos como false o como cadenas o listas vacías. Entonces, para las propiedades opcionales, cuando no se necesitan, es mejor no definirlas del todo.
 
 ### Ejemplo de front matter
 
