@@ -116,7 +116,14 @@ toc: true
 
 # Markdown
 
-TBD
+Todo artículo del blog se escribe en formato [markdown][0]. Consulte la [guía][0] para aprender como formatear el texto de diferentes maneras.
+
+# Soporte LaTeX
+
+El blog tiene soporte para escribir expresiones matemáticas usando LaTeX. Tanto para expresiones en línea como en modo deplegable se debe escribir el código LaTeX entre dos signos de dólar: `$$latex$$``.  
+
+Para expresiones en línea, simplemente se integra el código LaTeX en la misma redacción del párrafo. Para expresiones en línea, simplemente se escribe el código LaTeX en una línea separada.
+
 
 # Referencias APA
 
