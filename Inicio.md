@@ -20,7 +20,7 @@ No use letras tildadas (á,é,í,ó,ú), la letra ñ, o caracteres especiales en
 https://asoesem.org/autores/mbrenes
 ```
 
-El archivo de autor contendrá algunos metadatos en su front matter y una breve descripción del autor. Por ejemplo:
+El archivo de autor contendrá algunos metadatos en su front matter y una breve descripción del autor. Por ejemplo, el archivo `mbrenes.md` luciriá como se muestra a continuación:
 
 ```yaml
 ---
