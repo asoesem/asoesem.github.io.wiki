@@ -76,7 +76,7 @@ https://asoesem.org/articulos/como-escribir-un-doc-apa-en-latex
 
 Si se usan caracteres especiales o letras con signos de puntuación, este URL, aunque funcionará, se formateará de una forma ilegible para el usuario, que es algo indeseable en el nombre localizador de un artículo del blog.
 
-## Front Matter
+## Frontmatter
 
 Todo artículo comienza con una sección de metadatos, conocida como el front matter. Esta sección contiene algunos de los siguientes atributos:
 
