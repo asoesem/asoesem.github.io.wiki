@@ -4,7 +4,7 @@ Esta guía explicará cómo publicar artículos en el blog.
 
 # Registrar un Nuevo Autor
 
-Toda persona que vaya a publicar un artículo en el blog debe ser primero registrada como autor por medio de crearle un archivo de markdown con su nombre en directorio llamado `_authors`. 
+Toda persona que vaya a publicar un artículo en el blog debe ser primero registrada como autor por medio de crearle un archivo de markdown (extensión `.md`) con su nombre en directorio llamado `_authors`. 
 
 El nombre del archivo seguirá el siguiente patrón:
 
