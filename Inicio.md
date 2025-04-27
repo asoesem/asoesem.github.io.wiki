@@ -1,19 +1,112 @@
 ¡Bienvenido(a) al wiki de asoesem.org!
 
-# Front Matter
+Esta guía explicará cómo publicar artículos en el blog.
 
-* `layout`:
-* `title`:
-* `description`:
-* `date`:
-* `author`:
-* `image`:
-* `tags`:
-* `toc`:
-* `commissions`:
-* `featured`:
-* `comments`:
-* `share`: 
+# Registrar un Nuevo Autor
+
+Toda persona que vaya a publicar un artículo en el blog debe ser primero registrada como autor por medio de crearle un archivo en directorio llamado `_authors`. 
+
+El archivo tendra el formato:
+
+```text
+nombrecorto.md
+```
+
+Donde "nombre corto" es el nombre del usuario. Se recomienda usar la primera letra del nombre y su apellido. Por ejemplo, para una autora llamado María Brenes, su nombre de usuario sería `mbrenes`. 
+
+No use letras tildadas (á,é,í,ó,ú), la letra ñ, o caracteres especiales en el nombre de este archivo. Esto es importante porque el nombre del usuario será parte del URL para acceder a la página del autor. Por ejemplo:
+
+```text
+https://asoesem.org/autores/mbrenes
+```
+
+El archivo de autor contendrá algunos metadatos en su front matter y una breve descripción del autor. Por ejemplo:
+
+```yaml
+---
+username: mbrenes
+name: María Brenes
+image: '/images/104.jpg'
+---
+Investigadora de la Escuela de la Matemática.
+```
+
+Donde:
+
+* `username`: nombre corto del autor (se recomienda usar la primera letra del nombre seguida del apellido).
+* `nombre`: nombre del autor.
+* `image`: fotografía del autor o, en su defecto, alguna clase de avatar que desee usar para representarlo en los artículos. La imagen debe ser de 400 x 400 píxeles.
+
+La descripción se escribe en markdown y debe ser de una sola oración.
+
+
+# Crear Nuevo Artículo
+
+Todo nuevo artículo debe colocarse en la carpeta llamada `_posts`. El artículo se debe escribir en un archivo en [formato markdown][0], y el archivo debe tener una extensión `.md`. El nombre del archivo debe ser de la siguiente manera:
+
+```text
+aaaa-mm-dd-nombre-del-articulo.md
+```
+
+Donde:
+
+* `aaaa`: representa cada uno de los dígitos del año (por ejemplo: 2025).
+* `mm`: representa los dígitos del mes: `01`-`12.
+* `dd`: representa el día del mes: `01`-`31`.
+* `nombre-de-artículo`: es el nombre corto del artículo. 
+
+**Recomendaciones para el nombre del artículo:**
+
+Usa solo letras minúsculas de la 'a'-'z'. No use caracteres tildados (á,é,í,ó,ú), ni la letra ñ, ni caracteres especiales o de puntuación, salvo el guion corto, como se ve en el ejemplo.
+
+El siguiente es un ejemplo del nombre de un artículo:
+
+```text
+2025-04-25-como-escribir-un-doc-apa-en-latex.md
+```
+
+Es importante seguir estos lineamientos porque el nombre del archivo será parte del URL para acceder al artículo una vez publicado en el sitio. Por ejemplo:
+
+```text
+https://asoesem.org/articulos/como-escribir-un-doc-apa-en-latex
+``` 
+
+Si se usan caracteres especiales o letras con signos de puntuación, este URL, aunque funcionará, se formateará de una forma ilegible para el usuario, que es algo indeseable en el nombre localizador de un artículo del blog.
+
+## Front Matter
+
+Todo artículo comienza con una sección de metadatos, conocida como el front matter. Esta sección contiene algunos de los siguientes atributos:
+
+* `layout` (requerido): definir su valor como `post` para artículos de blog.
+* `title` (requerido): título del artículo tal como aparecerá en el blog.
+* `description` (opcional): Una breve descripción del contenido del artículo.
+* `date`(requerido): fecha en formato `aaaa-mm-ddTHH:mm:ss-06-00`.
+* `author`(requerido): nombre de autor según se definió en el directorio _authors
+* `image` (requerido): una imagen de 800x600 píxeles que represente el artículo.
+* `tags` (requerido): una lista de etiquetas, separadas por comas, y que representan las categorías del artículo.
+* `toc` (opcional): si deseas que el artículo tenga índice de contenidos, define su valor a: true.
+* `commissions` (opcional): una lista de comisiones a las que pertenece el artículo.
+* `featured` (opcional): si el artículo debería aparecer en la página principal de asoesem.org cambia su valor a: true
+* `comments` (opcional): si el artículo debería aceptar comentarios de los lectores, cambia su valor a: true
+* `share` (opcional): si el artículo debería mostrar botones para compartir el artículo en redes sociales, cambia su valor a true.
+
+### Ejemplo de Frontmatter
+
+```yaml
+---
+layout: post
+title: Cómo Escribir un Documento APA en LaTeX
+description: Guía sobre como escribir documentos en formato APA 7 usando LaTeX.
+date: 2025-04-25T16:00:00-06:00
+author: edalorzo
+image: '/images/61.png'
+tags: [apa,latex]
+commissions: [cofoma]
+featured: true
+toc: true
+---
+```
+
 
 # Markdown
 
@@ -26,3 +119,5 @@ TBD
 # Configuración
 
 TBD
+
+[0]: https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
