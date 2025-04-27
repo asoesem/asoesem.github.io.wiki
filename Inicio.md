@@ -144,6 +144,18 @@ $$a^2 + b^2 = c^2$$
 >
 > $$a^2 + b^2 = c^2$$
 
+Si se desea enumerar las ecuaciones, se deben utilizar los tradicionales entornos `begin{equation}`, `\begin{gather}`, `begin{align}`
+
+```markdown
+Recordemos que el Teorema de Pitágoras establece que:
+
+$$\begin{equation}a^2 + b^2 = c^2\end{equation}$$
+```
+
+> Recordemos que el Teorema de Pitágoras establece que:
+>
+> $$\begin{equation}a^2 + b^2 = c^2\end{equation} \qquad (1)$$
+
 
 # Referencias APA
 
