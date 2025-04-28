@@ -68,6 +68,19 @@ toc: true
 
 # Markdown
 
-Todo artículo del blog se escribe en formato [markdown][0]. Consulte la [guía][0] para aprender como formatear el texto de diferentes maneras.
+Todo artículo del blog se escribe en formato markdown. Consulte la [guía][0] para aprender como formatear el texto de diferentes maneras.
+
+Existen editores de Markdown gratuitos que puedes usar en línea. Entre los más famosos están:
+
+* [HackMD][1]
+* [SlackEdit][2]
+* [Dillinger][3]
+
+También puedes editar tus archivos directamente en editor de [Github][4].
+
 
 [0]: https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+[1]: https://hackmd.io
+[2]: https://stackedit.io
+[3]: https://dillinger.io
+[4]: https://github.com
