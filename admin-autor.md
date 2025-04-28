@@ -1,3 +1,5 @@
+# Administración de Autores
+
 # Crear un nuevo autor
 
 Toda persona que vaya a publicar un artículo en el blog debe ser primero registrada como autor por medio de crearle un archivo de markdown (extensión `.md`) con su nombre de usuario en el directorio llamado `_authors`. 
