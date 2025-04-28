@@ -209,16 +209,15 @@ cálculo diferencial es indispensable para resolver problemas complejos de
 optimización en diversas aplicaciones.
 ```
 
+Que produce una salida como:
+
+> Se ha demostrado que la comprensión de los conceptos fundamentales del cálculo  diferencial es crucial para abordar problemas de optimización complejos en diversas áreas aplicadas (Stewart, 2018).
+
 La opción `-A` suprime la inclusión del autor. También se puede especificar como `--suppress_author `
 
 Que produce una salida como:
 
 > Según Stewart (2018), la comprensión sólida de los conceptos fundamentales del  cálculo diferencial es indispensable para resolver problemas complejos de optimización en diversas aplicaciones.
-
-
-Que produce una salida como:
-
-> Se ha demostrado que la comprensión de los conceptos fundamentales del cálculo  diferencial es crucial para abordar problemas de optimización complejos en diversas áreas aplicadas (Stewart, 2018).
 
 ## Cita textual
 
@@ -232,20 +231,22 @@ Por ejemplo:
 La autora afirma que "la topología proporciona un marco abstracto 
 poderoso para entender la continuidad y la convergencia en espacios 
 no euclidianos" {% cite GARCIA -l 45 %}.
+```
 
 Que produce una salida como:
 
 > La autora afirma que "la topología proporciona un marco abstracto  poderoso para entender la continuidad y la convergencia en espacios 
 no euclidianos" (García, 2020, p. 45).
 
-La opción `-l` permite indicar la página o páginas en la fuente. Alternativamente, se puede especificar como ``--locator``.
+La opción `-l` permite indicar la página o páginas en la fuente. Alternativamente, se puede especificar como `--locator`.
 
 ### Narrativa
 
-Por ejemplo>
+Por ejemplo:
 
 ```markdown
 García {% cite GARCIA -A %} señala que "la topología proporciona un marco abstracto  poderoso para entender la continuidad y la convergencia en espacios no euclidianos" (p. 45).
+```
 
 Que produce la salida:
 
@@ -271,7 +272,7 @@ En el siguiente ejemplo se incluyen referencias bibliográficas que se obtendrá
 {% bibliography --file secundario --cited %}
 ```
 
-También es posible citar fuentes de diferentes archivos, el siguiente ejemplo, cita a Stewart usando un archivo de fuentes llamado `_bibliography/primario.bib`:
+También es posible citar fuentes de diferentes archivos. El siguiente ejemplo, cita a Stewart usando un archivo de fuentes llamado `_bibliography/primario.bib`:
 
 ```
 [...] para abordar problemas de optimización complejos en diversas áreas aplicadas {% cite STEWART --file primario %}
