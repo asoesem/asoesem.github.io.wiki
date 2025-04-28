@@ -1,6 +1,6 @@
 ¡Bienvenido(a) al wiki de asoesem.org!
 
-* [Administrar Autores](admin-autor.md)
+* [Administrar Autores](admin-autor)
 
 Esta guía explicará cómo publicar artículos en el blog.
 
