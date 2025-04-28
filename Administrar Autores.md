@@ -33,8 +33,8 @@ Investigadora de la Escuela de la Matemática.
 
 Donde:
 
-* `username` (requerido): nombre corto del autor. Debe corresponder con el nombre del archivo. Se recomienda usar la primera letra del nombre seguida del apellido.
+* `username` (requerido): nombre corto del autor. Debe corresponder con el nombre del archivo.
 * `nombre` (requerido): nombre del autor.
-* `image` (requerido): fotografía del autor o, en su defecto, alguna clase de avatar que desee usar para representarlo en los artículos. La imagen debe ser de 400 x 400 píxeles.
+* `image` (requerido): fotografía del autor o, en su defecto, alguna clase de avatar que desee usar para representarlo en los artículos (400 x 400 píxeles).
 
 La descripción se escribe en markdown y debe ser de una sola oración.
