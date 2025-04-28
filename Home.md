@@ -1,7 +1,7 @@
 ¡Bienvenido(a) al wiki de asoesem.org!
 
 * [Administrar Autores](administrar-autores)
-* [Crear Nuevo Artículo](crear-nuevo-articulo)
+* [Crear Nuevo Artículo](crear-nuevo-artículo)
 
 Esta guía explicará cómo publicar artículos en el blog.
 
