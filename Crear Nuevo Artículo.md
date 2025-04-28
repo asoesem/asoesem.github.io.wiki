@@ -29,7 +29,7 @@ https://asoesem.org/articulos/como-escribir-un-doc-apa-en-latex
 
 Si se usan caracteres especiales o letras con signos de puntuación, este URL, aunque funcionará, se formateará de una forma ilegible para el usuario, que es algo indeseable en el nombre localizador de un artículo del blog.
 
-# Frontmatter
+# Propiedades el artículo (frontmatter)
 
 Todo artículo comienza con una sección de metadatos, conocida como el front matter. Esta sección contiene algunos de los siguientes atributos:
 
@@ -49,7 +49,7 @@ Todo artículo comienza con una sección de metadatos, conocida como el front ma
 
 Omitir los valores opcionales es el equivalente a definirlos como false o como cadenas o listas vacías. Entonces, para las propiedades opcionales, cuando no se necesitan, es mejor no definirlas del todo.
 
-## Ejemplo de front matter
+# Ejemplo de front matter
 
 ```yaml
 ---
