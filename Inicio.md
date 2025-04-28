@@ -187,11 +187,11 @@ En este caso, KENNY y STEWART son identificadores de la fuente bibliográfica. L
 
 El archivo de fuentes bibliográficas puede contener múltiples entradas como esta, para diferentes tipos de fuentes.
 
-## Citas 
+## Paráfrasis 
 
 Al escribir un artículo en markdown, se puede utilizar el comando `{% cite id-ref %}` para referenciar alguna fuente cuyo identificador es `id-ref`.
 
-### Cita parentética:
+### Parentética:
 
 ```markdown
 Se ha demostrado que la comprensión de los conceptos fundamentales del cálculo 
@@ -199,11 +199,59 @@ diferencial es crucial para abordar problemas de optimización complejos en
 diversas áreas aplicadas  {% cite STEWART %}
 ```
 
+### Narrativa
+
+Para crear la cita narrativa, el escritor del artículo mencionará el nombre de la fuente manualmente, y al incluir la referencia adaptará el comando de cita para suprimir al autor.
+
+```markdown
+Según Stewart  {% cite ruby -A %}, la comprensión sólida de los conceptos fundamentales del 
+cálculo diferencial es indispensable para resolver problemas complejos de 
+optimización en diversas aplicaciones.
+```
+
+La opción `-A` suprime la inclusión del autor. También se puede especificar como `--suppress_author `
+
+Que produce una salida como:
+
+> Según Stewart (2018), la comprensión sólida de los conceptos fundamentales del  cálculo diferencial es indispensable para resolver problemas complejos de optimización en diversas aplicaciones.
+
+
 Que produce una salida como:
 
 > Se ha demostrado que la comprensión de los conceptos fundamentales del cálculo  diferencial es crucial para abordar problemas de optimización complejos en diversas áreas aplicadas (Stewart, 2018).
 
-### Referencias
+## Cita textual
+
+Para la cita textual, simplemente se debe incluir la referencia a la(s) página(s) en la fuente. 
+
+### Parentética
+
+Por ejemplo:
+
+```markdown
+La autora afirma que "la topología proporciona un marco abstracto 
+poderoso para entender la continuidad y la convergencia en espacios 
+no euclidianos" {% cite GARCIA -l 45 %}.
+
+Que produce una salida como:
+
+> La autora afirma que "la topología proporciona un marco abstracto  poderoso para entender la continuidad y la convergencia en espacios 
+no euclidianos" (García, 2020, p. 45).
+
+La opción `-l` permite indicar la página o páginas en la fuente. Alternativamente, se puede especificar como ``--locator``.
+
+### Narrativa
+
+Por ejemplo>
+
+```markdown
+García {% cite GARCIA -A %} señala que "la topología proporciona un marco abstracto  poderoso para entender la continuidad y la convergencia en espacios no euclidianos" (p. 45).
+
+Que produce la salida:
+
+> García (2020) señala que "la topología proporciona un marco abstracto poderoso para entender la continuidad y la convergencia en espacios no euclidianos" (p. 45).
+
+## Referencias
 
 Para que se despliegue la lista de obras referenciadas en tu artículo, simplemente coloca el siguiente código en tu artículo, en el punto donde deseas incrustar las referencias.
 
