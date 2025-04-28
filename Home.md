@@ -4,3 +4,4 @@
 * [Crear Nuevo Artículo](crear-nuevo-artículo)
 * [Soporte LaTeX](soporte-latex)
 * [Referencias APA](referencias-apa)
+* [Soporte Geogebra](soporte-geogebra)
