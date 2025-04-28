@@ -1,5 +1,7 @@
 ¡Bienvenido(a) al wiki de asoesem.org!
 
+* [Crear nuevo autor](crear-autor.md)
+
 Esta guía explicará cómo publicar artículos en el blog.
 
 # Registrar un nuevo autor
