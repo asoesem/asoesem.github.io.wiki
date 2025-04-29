@@ -40,8 +40,31 @@ $$\begin{equation}a^2 + b^2 = c^2\end{equation}$$
 >
 > $$\begin{equation}a^2 + b^2 = c^2\end{equation} \qquad (1)$$
 
+# MathJax
+
+La implementación actual de LaTeX del sitio web está basada en la librería de JavaScript llamada [MathJax][0]. La librería tiene soporte para las funciones más populares de LaTeX, pero tiene soporte para un numeroso, pero limitado, número de paquetes.
+
+Ver listado de [comandos soportados][1].
+
+A manera de ejemplo, consideremos los comandos `cancel` y `cancelTo`, ambos del paquete de LaTeX llamando [cancel][2]. Dicho paquete está soportado por MathJax, y para usarlo se debe importar usando el comando `\require`, antes de usar el comando, como se muestra a continuación.
+
+```markdown
+$$\require{cancel}$$
+```
+
+Luego, podrás utilizar el comando donde lo necesistes en tus expresiones de LaTeX:
+
+```tex
+$$\frac{2 \times \cancel{3}}{\cancel{3}} = 2$$
+```
+
+
 # Documentación Adicional
 
 El soporte de LaTeX en el sitio de asoesem.org está implementado con la librería MathJax, enconces, consulta la [documentación oficial](https://docs.mathjax.org/en/latest/) para más detalles.
 
-Ver listado de [comandos soportados](https://docs.mathjax.org/en/latest/input/tex/macros/index.html).
+
+
+[0]: https://docs.mathjax.org/en/latest/
+[1]: https://docs.mathjax.org/en/latest/input/tex/macros/index.html
+[2]: http://mirrors.ctan.org/macros/latex/contrib/cancel/cancel.pdf
