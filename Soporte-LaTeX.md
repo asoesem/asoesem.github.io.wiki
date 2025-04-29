@@ -73,10 +73,10 @@ Que puede definir usando el entorno `equation` en combinación con el entorno `s
 ```tex
 $$\begin{equation}
     \begin{split}
-        a^2 = b^2 + c^2 - 2bc \cos \alpha \\
-        a^2 + 2bc \cos \alpha = b^2 + c^2 \\
-        2bc \cos \alpha = b^2 + c^2 - a^2 \\
-        \cos \alpha = \frac{b^2 + c^2 - a^2}{2bc}
+        a^2 = b^2 + c^2 - 2bc \cdot \cos(\alpha) \\
+        a^2 + 2bc \cdot \cos(\alpha) = b^2 + c^2 \\
+        2bc \cdot \cos(\alpha) = b^2 + c^2 - a^2 \\
+        \cos(\alpha) = \frac{b^2 + c^2 - a^2}{2bc}
     \end{split}
 \end{equation}$$
 ```
@@ -117,6 +117,30 @@ Que luce de la siguiente manera
 ```
 
 De nuevo, si se desea enumerar la totalidad de la ecuación en vez de cada línea, se puede combinar con `split`, y si no se desea numeración del todo, se puede usar `align*`.
+
+# Etiquetar y Referenciar Ecuaciones
+
+También es posible etiquetar una ecuación con el comando `\label` y referenciarla luego en el texto con el comando `\eqref`. El siguiente ejemplo es una demostración.
+
+```text
+$$
+\begin{equation} \label{eq:pitagoras}
+  a^2 + b^2 = c^2
+\end{equation}
+$$
+
+La ecuación $$\eqref{eq:pitagoras}$$ demuestra que...
+```
+
+Que luce como:
+
+```math
+\begin{equation}
+  a^2 + b^2 = c^2
+\end{equation}
+```
+
+> La ecuación (1) demuestra que...
 
 # MathJax
 
