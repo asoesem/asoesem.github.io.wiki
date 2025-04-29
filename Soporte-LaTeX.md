@@ -28,6 +28,28 @@ Nótese que se deja una línea vacía antes de la expresión delimitada de LaTeX
 >
 > $$a^2 + b^2 = c^2$$
 
+# Expresiones multilínea
+
+En ciertas ocasiones puede ser útil desarrollar una expresión matemática que ocupa múltiples lineas. Para tal propósito puedes usar `\begin{aligned} \end{aligned}`, que servirá para expresiones multilínea que se puede alinear en algún punto.
+
+```text
+$$\begin{aligned}
+\cos{43^{\circ}} &= \dfrac{a}{27^{\circ}} \\
+27^{\circ}\cos{43^{\circ}} &= a
+\end{aligned}$$
+```
+
+El punto de alineamiento se define con el ámpersand `&`. Un retorno de carro (o una nueva línea) se define con dos líneas invertidas `\\`.
+
+```math
+\begin{aligned}
+\cos{43^{\circ}} &= \dfrac{a}{27^{\circ}} \\
+27^{\circ}\cos{43^{\circ}} &= a
+\end{aligned}
+```
+
+Si necesitas dejar más espacio entre dos líneas, puedes configurar el tamaño del espacio al definir el retorno de carro, por ejemplo `\\[10pt]` dejára 10 puntos antes de escribir la siguiente línea.
+
 # Ecuaciones
 
 Los entornos `equation` y `equation*` en LaTeX, que forman parte del paquete `amsmath`, se utilizan para mostrar una ecuación. En el caso de `equation`, la ecuación será numerada, mientras que si usas `equation*` su numeración se suprime.
