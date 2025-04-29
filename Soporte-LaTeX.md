@@ -58,10 +58,6 @@ Luego, podrás utilizar el comando donde lo necesistes en tus expresiones de LaT
 $$\frac{2 \times \cancel{3}}{\cancel{3}} = 2$$
 ```
 
-```math
-\frac{2 \times \bcancel{3}}{\bcancel{3}} = 2
-```
-
 # Documentación Adicional
 
 El soporte de LaTeX en el sitio de asoesem.org está implementado con la librería MathJax, enconces, consulta la [documentación oficial][1] para más detalles.
