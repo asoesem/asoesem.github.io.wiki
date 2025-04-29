@@ -29,7 +29,7 @@ pie title ¿Qué no tiene Voldemort?
          "Nariz" : 45
 ```
 
-Ejemplo 2: Mapa Mental
+# Ejemplo 2: Mapa Mental
 
 ```text
 ```mermaid
