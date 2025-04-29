@@ -32,6 +32,7 @@ pie title ¿Qué no tiene Voldemort?
 # Ejemplo 2: Mapa Mental
 
 ```text
+{% mermaid %}
 mindmap
   root((Mapa mental))
     Orígenes
@@ -48,6 +49,7 @@ mindmap
     Herramientas
       Lápiz y papel
       Mermaid
+{% endmermaid %}
 ```
 
 ```mermaid
@@ -72,12 +74,14 @@ mindmap
 # Ejemplo 3: Diagrama XY
 
 ```text
+{% mermaid %}
 xychart-beta
     title "Ingresos por ventas"
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Agu, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en $)" 4000 --> 11000
     bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
     line [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+{% endmermaid %}
 ```
 
 ```mermaid
