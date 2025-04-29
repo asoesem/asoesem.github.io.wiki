@@ -54,10 +54,9 @@ $$\require{cancel}$$
 
 Luego, podrás utilizar el comando donde lo necesistes en tus expresiones de LaTeX:
 
-```tex
+```text
 $$\frac{2 \times \cancel{3}}{\cancel{3}} = 2$$
 ```
-
 
 # Documentación Adicional
 
