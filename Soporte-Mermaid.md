@@ -37,7 +37,6 @@ mindmap
   root((Mapa mental))
     Orígenes
       Larga historia
-      ::icon(fa fa-book)
       Popularización
       El autor británico de psicología popular Tony Buzan
     Investigación
