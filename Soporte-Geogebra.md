@@ -1,6 +1,13 @@
 Se puede agregar un gráfico interactivo de Geogebra mediante agregar el código embebible del gráfico dentro del artículo.
 
-Para tal fin, primero se debe publicar el gráfico de Geogebra en los recursos de Geogebra. Luego, en los recursos de usuario, se busca la actividad y se oprime el botón “Compartir” y luego la opción de “Incrustar” código.
+Para tal fin, primero se debe publicar el gráfico de Geogebra en los recursos de Geogebra. Luego, en los recursos de usuario, se busca la actividad y se oprime el botón “Compartir” 
+
+![Actividad de Geogebra](images/ggb-actividad.png)
+
+
+Luego la opción de “Incrustar” código.
+
+![Actividad de Geogebra](images/ggb-incrustar.png)
 
 Dicho código debe ser integrado dentro del artículo en el punto en donde se desea que aparezca el gráfico interactivo de Geogebra.
 
