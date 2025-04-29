@@ -1,14 +1,15 @@
 Nuestro sitio web soporta la creación de [diagramas mermaid](https://mermaid.js.org/). Para crear un diagrama de mermaid, simplemente se debe colocar los comandos de mermaid dentro del siguiente delimitador:
 
-Mermaid soporta un gran número diferente de diagramas, entre los que se encuentran gráficos de barras, circulares, diagramas de flujo, de secuencia, de clases, entidad, relación y muchos más.
-
-Consulta la [documentación](https://mermaid.js.org/ecosystem/tutorials.html) para ver más ejemplos. También puedes probar el [editor de diagramas](https://mermaid.live/edit) para ver cómo se ven algunos de estos tipos de diagramas.
-
 ```text
 {% mermaid %}
 
 {% endmermaid %}
 ```
+
+Mermaid soporta un gran número diferente de diagramas, entre los que se encuentran gráficos de barras, circulares, diagramas de flujo, de secuencia, de clases, entidad, relación y muchos más.
+
+Consulta la [documentación](https://mermaid.js.org/ecosystem/tutorials.html) para ver más ejemplos. También puedes probar el [editor de diagramas](https://mermaid.live/edit) para ver cómo se ven algunos de estos tipos de diagramas.
+
 
 # Ejemplo
 
