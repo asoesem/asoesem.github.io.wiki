@@ -19,4 +19,4 @@ Por ejemplo:
 
 Al publicar el artículo en el sitio web, el gráfico de Geogebra se cargará en el punto donde se incrustó.
 
-Es importante asegurarse de que el gráfico de Geogebra tiene las dimensiones apropiadas para la página. También, hay que tomar en cuenta que el gráfico podría no verse bien o funcionar apropiadamente cuando el sitio se vista desde dispositivos electrónicos como teléfonos celulares o tabletas. Entonces, aunque es un recurso genial, se debe utilizar con moderación y siempre con fines interactivos, no solo con fines gráficos que se puedan sustituir fácilmente con una simple imagen.
+Es importante asegurarse de que el gráfico de Geogebra tiene las dimensiones apropiadas para la página a la hora de crearlo. También, hay que tomar en cuenta que el gráfico podría no verse bien o funcionar apropiadamente cuando el sitio se visita desde dispositivos electrónicos como teléfonos celulares o tabletas. Entonces, aunque es un recurso genial, se debe utilizar con moderación y siempre con fines interactivos, no solo con fines gráficos que se puedan sustituir fácilmente con una simple imagen.
