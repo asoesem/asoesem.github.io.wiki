@@ -69,3 +69,23 @@ mindmap
       Lápiz y papel
       Mermaid
 ```
+
+# Ejemplo 3: Diagrama XY
+
+```text
+xychart-beta
+    title "Ingresos por ventas"
+    x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Agu, Sep, Oct, Nov, Dic]
+    y-axis "Ingresos (en $)" 4000 --> 11000
+    bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+    line [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+```
+
+```mermaid
+xychart-beta
+    title "Ingresos por ventas"
+    x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Agu, Sep, Oct, Nov, Dic]
+    y-axis "Ingresos (en $)" 4000 --> 11000
+    bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+    line [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+```
