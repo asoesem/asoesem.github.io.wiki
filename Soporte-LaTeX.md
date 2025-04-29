@@ -44,4 +44,4 @@ $$\begin{equation}a^2 + b^2 = c^2\end{equation}$$
 
 El soporte de LaTeX en el sitio de asoesem.org está implementado con la librería MathJax, enconces, consulta la [documentación oficial](https://docs.mathjax.org/en/latest/) para más detalles.
 
-Ver [comandos soportados](https://docs.mathjax.org/en/latest/input/tex/macros/index.html).
+Ver listado de [comandos soportados](https://docs.mathjax.org/en/latest/input/tex/macros/index.html).
