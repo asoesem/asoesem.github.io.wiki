@@ -34,8 +34,8 @@ En ciertas ocasiones puede ser útil desarrollar una expresión matemática que 
 
 ```text
 $$\begin{aligned}
-\cos{43^{\circ}} &= \dfrac{a}{27^{\circ}} \\
-27^{\circ}\cos{43^{\circ}} &= a
+\cos(43^{\circ}) &= \dfrac{a}{27^{\circ}} \\
+27^{\circ}\cos(43^{\circ}) &= a
 \end{aligned}$$
 ```
 
@@ -43,8 +43,8 @@ El punto de alineamiento se define con el ámpersand `&`. Un retorno de carro (o
 
 ```math
 \begin{aligned}
-\cos{43^{\circ}} &= \dfrac{a}{27^{\circ}} \\
-27^{\circ}\cos{43^{\circ}} &= a
+\cos(43^{\circ}) &= \dfrac{a}{27^{\circ}} \\
+27^{\circ}\cos(43^{\circ}) &= a
 \end{aligned}
 ```
 
