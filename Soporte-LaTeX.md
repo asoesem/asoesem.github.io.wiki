@@ -142,7 +142,7 @@ Que luce como:
 
 > La ecuación (1) demuestra que...
 
-# MathJax
+# Paquetes soportados
 
 La implementación actual de LaTeX del sitio web está basada en la librería de JavaScript llamada [MathJax][0]. La librería tiene soporte para las funciones más populares de LaTeX, pero tiene soporte para un numeroso, pero limitado, número de paquetes.
 
