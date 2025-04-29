@@ -1,4 +1,4 @@
-El blog tiene soporte para escribir expresiones matemáticas usando LaTeX. Tanto para expresiones en línea como en modo deplegable se debe escribir el código LaTeX entre dos signos de dólar: `$$latex$$`.
+El blog tiene soporte para escribir expresiones matemáticas usando LaTeX. Tanto para expresiones en línea como en modo deplegable se debe escribir el código LaTeX delimitado entre dos signos de dólar: `$$ $$`. Si los colocas en medio de tu texto, será una expresión en línea, si los colocas en una línea aparte será modo desplegable.
 
 # Modo en Línea
 
@@ -21,6 +21,8 @@ Recordemos que el Teorema de Pitágoras establece que:
 
 $$a^2 + b^2 = c^2$$
 ```
+
+Nótese que se deja una línea vacía antes de la expresión delimitada de LaTeX. El resultado luce de la siguiente manera:
 
 > Recordemos que el Teorema de Pitágoras establece que:
 >
