@@ -32,7 +32,6 @@ pie title ¿Qué no tiene Voldemort?
 # Ejemplo 2: Mapa Mental
 
 ```text
-```mermaid
 mindmap
   root((Mapa mental))
     Orígenes
