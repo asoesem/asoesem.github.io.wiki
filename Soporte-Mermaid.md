@@ -42,7 +42,7 @@ mindmap
       El autor británico de psicología popular Tony Buzan
     Investigación
       Sobre efectividad<br/>y características
-      Sobre Creación AUtomática
+      Sobre Creación Automática
         Usoss
             Técnicas creativas
             Plenación estratégica
@@ -62,7 +62,7 @@ mindmap
       El autor británico de psicología popular Tony Buzan
     Investigación
       Sobre efectividad<br/>y características
-      Sobre Creación AUtomática
+      Sobre Creación Automática
         Usoss
             Técnicas creativas
             Plenación estratégica
