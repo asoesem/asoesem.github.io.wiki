@@ -70,7 +70,7 @@ Que luce como:
 \end{equation}
 ```
 
-# Multiples ecuaciones centradas
+# Múltiples ecuaciones centradas
 
 Los entornos `gather` y `gather*` en LaTeX, que forman parte del paquete `amsmath`, se utilizan para mostrar un grupo de ecuaciones. Su propósito principal es centrar cada línea del grupo de ecuaciones de forma independiente. En el caso de `gather`, cada ecuación será numerada, mientras que si usas `gather*` su numeración se suprime.
 
@@ -130,6 +130,8 @@ $$\begin{align}
   x - y   &= 1
 \end{align}$$
 ```
+
+El punto de alineamiento se define con el ámpersand `&`. Un retorno de carro (o una nueva línea) se define con dos líneas invertidas `\\`. Además, si necesitas dejar más espacio entre dos líneas, puedes configurar el tamaño del espacio al definir el retorno de carro, por ejemplo `\\[10pt]` dejára 10 puntos antes de escribir la siguiente línea.
 
 Que luce de la siguiente manera
 
