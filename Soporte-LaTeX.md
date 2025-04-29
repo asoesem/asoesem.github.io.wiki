@@ -46,7 +46,7 @@ Que luce como:
 \end{equation}
 ```
 
-# Multiples Ecuaciones Centradas
+# Multiples ecuaciones centradas
 
 Los entornos `gather` y `gather*` en LaTeX, que forman parte del paquete `amsmath`, se utilizan para mostrar un grupo de ecuaciones. Su propósito principal es centrar cada línea del grupo de ecuaciones de forma independiente. En el caso de `gather`, cada ecuación será numerada, mientras que si usas `gather*` su numeración se suprime.
 
@@ -94,9 +94,9 @@ Que luciría de la siguiente manera:
 \end{equation}
 ```
 
-# Múltiples Ecuaciones Alineadas
+# Múltiples ecuaciones alineadas
 
-Que puede definir usando los entornos `align` y `align*`. De nuevo, con `align` las ecuaciones son numeradas, con `align*` no.
+Se pueden definir usando los entornos `align` y `align*`. De nuevo, con `align` las ecuaciones son numeradas, con `align*` no.
 
 El siguiente ejemplo muestra un sistema de ecuaciones alineado en el igual:
 
@@ -118,7 +118,7 @@ Que luce de la siguiente manera
 
 De nuevo, si se desea enumerar la totalidad de la ecuación en vez de cada línea, se puede combinar con `split`, y si no se desea numeración del todo, se puede usar `align*`.
 
-# Etiquetar y Referenciar Ecuaciones
+# Etiquetar y referenciar ecuaciones
 
 También es posible etiquetar una ecuación con el comando `\label` y referenciarla luego en el texto con el comando `\eqref`. El siguiente ejemplo es una demostración.
 
@@ -156,7 +156,7 @@ A manera de ejemplo, consideremos los comandos `cancel` y `cancelTo`, ambos del 
 $$\require{cancel}$$
 ```
 
-Luego, podrás utilizar el comando donde lo necesistes en tus expresiones de LaTeX:
+Luego, podrás utilizar el comando donde lo necesites en tus expresiones de LaTeX:
 
 ```text
 $$\frac{2 \times \cancel{3}}{\cancel{3}} = 2$$
@@ -181,9 +181,9 @@ Al día de hoy se conserva, mayoritariamente, la configuración predeterminada c
 </script>
 ```
 
-# Documentación Adicional
+# Documentación adicional
 
-El soporte de LaTeX en el sitio de asoesem.org está implementado con la librería MathJax, enconces, consulta la [documentación oficial][1] para más detalles.
+El soporte de LaTeX en el sitio de asoesem.org está implementado con la librería MathJax, entonces, consulta la [documentación oficial][1] para más detalles.
 
 [0]: https://docs.mathjax.org/en/latest/
 [1]: https://docs.mathjax.org/en/latest/input/tex/macros/index.html
