@@ -162,6 +162,25 @@ Luego, podrás utilizar el comando donde lo necesistes en tus expresiones de LaT
 $$\frac{2 \times \cancel{3}}{\cancel{3}} = 2$$
 ```
 
+# Configuración MathJax
+
+La configuración actual del MathJax del sitio web de la asoesem se encuentra en el archivo [_layouts/default.html](https://github.com/asoesem/asoesem.github.io/blob/main/_layouts/default.html#L30)
+
+Al día de hoy se conserva, mayoritariamente, la configuración predeterminada con algunas personalizaciones menores.
+
+```js
+<script>
+    MathJax = {
+      tex: {
+        tags: 'ams'
+      },
+      svg: {
+        fontCache: 'global'
+      },
+    };
+</script>
+```
+
 # Documentación Adicional
 
 El soporte de LaTeX en el sitio de asoesem.org está implementado con la librería MathJax, enconces, consulta la [documentación oficial][1] para más detalles.
