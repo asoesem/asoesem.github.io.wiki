@@ -148,6 +148,8 @@ La implementación actual de LaTeX del sitio web está basada en la librería de
 
 Ver listado de [comandos soportados][1].
 
+Con la configuración actual del sitio, los paquetes [ams][3], [newcommand][4], [require][5], [autoload][6], [configmacros][7], y [noundefined][8], se cargan de forma predeterminada. Las extensiones restantes (excepto física y colorv2) se cargan automáticamente cuando es necesario, o puedes usar el comando `\require` para cargar cualquiera de ellas explícitamente.
+
 A manera de ejemplo, consideremos los comandos `cancel` y `cancelTo`, ambos del paquete de LaTeX llamando [cancel][2]. Dicho paquete está soportado por MathJax, y para usarlo se debe importar usando el comando `\require`, antes de usar el comando, como se muestra a continuación.
 
 ```markdown
@@ -167,3 +169,9 @@ El soporte de LaTeX en el sitio de asoesem.org está implementado con la librer�
 [0]: https://docs.mathjax.org/en/latest/
 [1]: https://docs.mathjax.org/en/latest/input/tex/macros/index.html
 [2]: http://mirrors.ctan.org/macros/latex/contrib/cancel/cancel.pdf
+[3]: https://docs.mathjax.org/en/latest/input/tex/extensions/ams.html#tex-ams
+[4]: https://docs.mathjax.org/en/latest/input/tex/extensions/newcommand.html#tex-newcommand
+[5]: https://docs.mathjax.org/en/latest/input/tex/extensions/require.html#tex-require
+[6]: https://docs.mathjax.org/en/latest/input/tex/extensions/autoload.html#tex-autoload
+[7]: https://docs.mathjax.org/en/latest/input/tex/extensions/configmacros.html#tex-configmacros
+[8]: https://docs.mathjax.org/en/latest/input/tex/extensions/noundefined.html#tex-noundefined
