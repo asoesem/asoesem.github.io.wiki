@@ -26,19 +26,97 @@ $$a^2 + b^2 = c^2$$
 >
 > $$a^2 + b^2 = c^2$$
 
-# Ecuaciones Numeradas
+# Ecuaciones
 
-Si se desea enumerar las ecuaciones, se deben utilizar los tradicionales entornos `begin{equation}`, `\begin{gather}`, `begin{align}`
+Los entornos `equation` y `equation*` en LaTeX, que forman parte del paquete `amsmath`, se utilizan para mostrar una ecuación. En el caso de `equation`, la ecuación será numerada, mientras que si usas `equation*` su numeración se suprime.
 
 ```markdown
 Recordemos que el Teorema de Pitágoras establece que:
 
-$$\begin{equation}a^2 + b^2 = c^2\end{equation}$$
+$$\begin{equation}
+   a^2 + b^2 = c^2
+\end{equation}$$
 ```
 
-> Recordemos que el Teorema de Pitágoras establece que:
->
-> $$\begin{equation}a^2 + b^2 = c^2\end{equation} \qquad (1)$$
+Que luce como:
+
+```math
+\begin{equation}
+   a^2 + b^2 = c^2 \qquad (1)
+\end{equation}
+```
+
+# Multiples Ecuaciones Centradas
+
+Los entornos `gather` y `gather*` en LaTeX, que forman parte del paquete `amsmath`, se utilizan para mostrar un grupo de ecuaciones. Su propósito principal es centrar cada línea del grupo de ecuaciones de forma independiente. En el caso de `gather`, cada ecuación será numerada, mientras que si usas `gather*` su numeración se suprime.
+
+```text
+$$\begin{gather}
+  a^2 + b^2 = c^2 \\
+  x^2 + b^2 = 1
+\end{gather}$$
+```
+
+Que luciría como:
+
+```math
+\begin{gather}
+  a^2 + b^2 = c^2 \qquad (1) \\
+  x^2 + b^2 = 1   \qquad (2)
+\end{gather}
+```
+
+# Ecuación Larga
+
+Que puede definir usando el entorno `equation` en combinación con el entorno `split`:
+
+```tex
+$$\begin{equation}
+    \begin{split}
+        a^2 = b^2 + c^2 - 2bc \cos \alpha \\
+        a^2 + 2bc \cos \alpha = b^2 + c^2 \\
+        2bc \cos \alpha = b^2 + c^2 - a^2 \\
+        \cos \alpha = \frac{b^2 + c^2 - a^2}{2bc}
+    \end{split}
+\end{equation}$$
+```
+
+Que luciría de la siguiente manera:
+
+```math
+\begin{equation}
+    \begin{split}
+        a^2 = b^2 + c^2 - 2bc \cdot \cos(\alpha) \\
+        a^2 + 2bc \cdot \cos(\alpha) = b^2 + c^2 \\
+        2bc \cdot \cos(\alpha) = b^2 + c^2 - a^2 \\
+        \cos(\alpha) = \frac{b^2 + c^2 - a^2}{2bc}
+    \end{split} \qquad (1)
+\end{equation}
+```
+
+# Múltiples Ecuaciones Alineadas
+
+Que puede definir usando los entornos `align` y `align*`. De nuevo, con `align` las ecuaciones son numeradas, con `align*` no.
+
+El siguiente ejemplo muestra un sistema de ecuaciones alineado en el igual:
+
+```text
+$$\begin{align}
+  2x + 3y &= 7 \\
+  x - y   &= 1
+\end{align}$$
+```
+
+Que luce de la siguiente manera
+
+```math
+\begin{align}
+  2x + 3y &= 7  \qquad (1) \\
+  x - y   &= 1  \qquad (2)
+\end{align}
+```
+
+De nuevo, si se desea enumerar la totalidad de la ecuación en vez de cada línea, se puede combinar con `split`, y si no se desea numeración del todo, se puede usar `align*`.
 
 # MathJax
 
