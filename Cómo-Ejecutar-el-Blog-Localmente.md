@@ -12,7 +12,7 @@ Jekyll está implementando en el lenguaje de programación [Ruby](https://www.ru
 
 [Descargar instalador de Ruby](https://rubyinstaller.org)
 
-La version recomendada es la 3.1.x. With DevKit
+La version recomendada es la 3.1.x. With DevKit, donde "x" es cualquier número que representa el último release de la versión 3.1.
 
 En el menú de descargas, asegúrate de descargar de la sección llamada "With DevKit" (con el kit de desarrollo). El Kit de Desarrollo contiene compiladores adicionales para algunos paquetes especiales que usa Jekyll en blog de ASOESEM.
 
