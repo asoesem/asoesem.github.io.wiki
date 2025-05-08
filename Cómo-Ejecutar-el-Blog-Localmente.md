@@ -12,5 +12,11 @@ En el menú de descargas, asegúrate de descargar de la sección llamada "With D
 
 Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar, las opciones predeterminadas funcionarán siempre que incluyan `MSYS2` y `MINGW` (Lo comprenderás cuando el instalador te lo pregunte). Este componente del instalador contiene compiladores y otros programas necesarios para que Jekyll pueda compilar el sitio web.
 
+Cuando el instalador termine, encontrarás un programa llamado MSYS2 en tu menú de programas. Invócalo y se abrirá una terminal de comandos.
+
+# Descargar Github Desktop
+A fin de poder subir los cambios que realices al sitio web, necesitarás Github Desktop, una aplicación que te permite subir y descargar archivos directamente del repositorio de la asociación.
+
+[Descargar Github Desktop](https://desktop.github.com/download/)
 
 
