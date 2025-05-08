@@ -53,3 +53,32 @@ Si lo haces así, el repositorio del sitio web quedará en la ruta:
 ```txt
 C:\repositorios\asoesem.github.io
 ```
+
+# Ejecutar Jekyll
+
+Ahora que ya tienes el repositorio descargado, puedes regresar a tu linea de comandos de Windows y vas a ejecutar el siguiente comando para ubicarte el directorio en donde clonaste el repositorio de asoesem.
+
+```txt
+cd C:\repositorios\asoesem.github.io
+```
+
+El comando `cd` significa "cambiar directorio". Una vez ubicados en el directorio en donde está el código del sitio web, debes correr el siguiente comando para construir el sitio la primera vez:
+
+```
+bundle install
+```
+
+Este comando instalará los componentes especiales de jekyll que el sitio de la asoesem está usando, como el soporte de APA, el soporte para figuras, y algunos otros.
+
+Una vez que este comando haya completado la configuración inicial del sitio web, podrás ejecutar un servidor con el sitio web localmente mediante correr el siguiente comando:
+
+```txt
+set JEKYLL_ENV=development
+bundle exec jekyll serve --watch --force_polling
+````
+
+Este comando convierte tu computador en un servidor de jekyll que servirá el sitio web de la asociación localmente. Podrás acceder al sitio si vas a tu navegador de internet a la dirección:
+
+```txt
+http://127.0.0.1:4000/
+```
