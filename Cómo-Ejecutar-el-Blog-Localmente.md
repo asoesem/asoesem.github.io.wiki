@@ -18,21 +18,27 @@ Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar
 
 # Instalar Jekyll
 
-Cuando el instalador termine, busca en el menu de windows por un programa llamado CMD, que es la línea de comandos del sistema. Abre el programa y escribe el siguiente comando para instalar Jekyll
+Cuando el instalador termine, busca en el menú de Windows por un programa llamado CMD o Línea de Comandos del Sistema. Simplemente abre el menu de Windows y escribe `cmd` para localizar el programa. Abre dicho programa y escribe el siguiente comando en la línea de comandos para instalar Jekyll:
 
 ```text
 gem install jekyll bundler
 ```
 
-Una vez que el programa esté instalado puedes verificar la instalación corriendo el comando:
+Una vez que el programa esté instalado, puedes verificar la instalación exitosa corriendo el comando:
 
 ```text
 jekyll -v
 ```
 
+Verás una salida como:
+
+> jekyll 4.4.1
+
+Indicando la versión del programa Jekyll que acabas de instalar.
+
 # Descargar Github Desktop
 
-A fin de poder subir los cambios que realices al sitio web, necesitarás Github Desktop, una aplicación que te permite subir y descargar archivos directamente del repositorio de la asociación.
+A fin de poder subir los cambios que realices al sitio web, necesitarás Github Desktop, una aplicación que te permite subir y descargar archivos directamente del repositorio de la asociación, más específicamente del repositorio que contiene el sitio web de ASOESEM.
 
 [Descargar Github Desktop](https://desktop.github.com/download/)
 
