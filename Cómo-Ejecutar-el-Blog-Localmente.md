@@ -8,6 +8,8 @@ Jekyll utiliza el lenguaje de programación [Ruby](https://www.ruby-lang.org/es/
 
 [Descargar instalador de Ruby](https://rubyinstaller.org)
 
+La version recomendada es la 3.1.x.
+
 En el menú de descargas, asegúrate de descargar de la sección llamada "With DevKit" (con el kit de desarrollo). Además, verás archivos para diferentes tipos de procesadores (arm, x64, x86, etc). Si tienes un procesador Intel o similar de 64 bits, descarga el x64. Si tienes un procesador Intel, pero no estás seguro de si es de 64-bits, puedes descargar el x86. Descarga ARM solo si tu procesador es un ARM.
 
 Asegúrate de escoger todas las casillas cuando el instalador te pregunte qué deseas instalar.
