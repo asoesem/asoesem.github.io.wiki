@@ -12,6 +12,8 @@ En el menú de descargas, asegúrate de descargar de la sección llamada "With D
 
 Es recomendable ejecutar el instalador como "Administrador" (haz clic derecho sobre el instalador descargado y escoje "Ejecutar como administrador"), para asegurarse de que el instalador tenga éxito.
 
+Asegúrate de escoger todas las casillas cuando el instalador te pregunte qué deseas instalar.
+
 Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar, las opciones predeterminadas funcionarán siempre que incluyan `MSYS2` y `MINGW` (Lo comprenderás cuando el instalador te lo pregunte). Este componente del instalador contiene compiladores y otros programas necesarios para que Jekyll pueda compilar el sitio web.
 
 Cuando el instalador termine, encontrarás un programa llamado MSYS2 en tu menú de programas. Invócalo y se abrirá una terminal de comandos.
