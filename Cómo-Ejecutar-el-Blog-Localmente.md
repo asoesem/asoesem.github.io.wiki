@@ -67,6 +67,7 @@ cd C:\repositorios\asoesem.github.io
 El comando `cd` significa "cambiar directorio". Una vez ubicados en el directorio en donde está el código del sitio web, debes correr el siguiente comando para construir el sitio la primera vez:
 
 ```
+ridk enable
 bundle install
 ```
 
@@ -88,3 +89,11 @@ http://127.0.0.1:4000/
 La opción `—watch` nos asegura que con solo cambiar algún artículo en el directorio `_posts` el sitio se actualizará de inmediato y con solo refrescar tu navegador verás los cambios reflejados de inmediato.
 
 Todos estos cambios solo serán visibles localmente en tu computador, y no subirán al repositorio oficial a menos que así se lo solicites a Github Desktop.
+
+# Descargar Visual Studio Code
+
+Para editar los archivos de markdown se recomienda descargar [Visual Studio Code](https://code.visualstudio.com/download), que es un moderno editor de código que permite editar archivos de este tipo con mucha facilidad.
+
+# Sincronizar Repositorio
+
+Puedes usar la aplicación de Github Desktop para sincronizar tus archivos con el repositorio. Si haces cambios, puedes subir esos cambios al repositorio y si otras personas han hecho cambios al repositorio los puedes descargar localmente por medio de descargar la última versión del código.
