@@ -1,0 +1,12 @@
+El blog corre utilizando un programa llamado [Jekyll](https://jekyllrb.com), que es el que se encarga de compilar todos los artículos y convertirlos a HTML.
+
+Como lo más probable es que la mayoría de nuestros usuarios usen Windows, esta guía está escrita para ellos.
+
+# Instalar Jekyll
+
+Jekyll utiliza el lenguaje de programación [Ruby](https://www.ruby-lang.org/es/), así que el primer paso será descargar los instaladores e instalar el motor de Ruby.
+
+[Descargar Instalador de Ruby](https://rubyinstaller.org)
+
+En el menú de descargas, asegúrate de descargar de la sección llamada "With DevKit" (con el kit de desarrollo). Además, verás archivos para diferentes tipos de procesadores (arm, x64, x86, etc). Si tienes un procesador Intel o similar de 64 bits, descarga el x64. Si tienes un procesador Intel, pero no estás seguro de si es de 64-bits, puedes descargar el x86. Descarga ARM solo si tu procesador es un ARM.
+
