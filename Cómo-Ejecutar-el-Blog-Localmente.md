@@ -82,3 +82,7 @@ Este comando convierte tu computador en un servidor de jekyll que servirá el si
 ```txt
 http://127.0.0.1:4000/
 ```
+
+La opción `—watch` nos asegura que con solo cambiar algún artículo en el directorio `_posts` el sitio se actualizará de inmediato y con solo refrescar tu navegador verás los cambios reflejados de inmediato.
+
+Todos estos cambios solo serán visibles localmente en tu computador, y no subirán al repositorio oficial a menos que así se lo solicites a Github Desktop.
