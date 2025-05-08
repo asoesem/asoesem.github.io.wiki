@@ -14,6 +14,8 @@ Es recomendable ejecutar el instalador como "Administrador" (haz clic derecho so
 
 Asegúrate de escoger todas las casillas cuando el instalador te pregunte qué deseas instalar.
 
+Al final el instalador te preguntará si deseas correr "ridik install". Debes escoger esa casilla y ejecutar el final del instalador.
+
 Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar, las opciones predeterminadas funcionarán siempre que incluyan `MSYS2` y `MINGW` (Lo comprenderás cuando el instalador te lo pregunte). Este componente del instalador contiene compiladores y otros programas necesarios para que Jekyll pueda compilar el sitio web.
 
 Cuando el instalador termine, encontrarás un programa llamado MSYS2 en tu menú de programas. Invócalo y se abrirá una terminal de comandos.
