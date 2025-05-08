@@ -18,7 +18,7 @@ En el menú de descargas, asegúrate de descargar de la sección llamada "With D
 
 En la lista de instaladores verás archivos para diferentes tipos de procesadores (arm, x64, x86, etc). Es muy probable que tengas un procesador Intel o similar de 64 bits, entonces descarga el archivo que termina en x64.
 
-Asegúrate de marcar todas las componentes de instalación cuando corras el instalador.
+Asegúrate de marcar todos las componentes de instalación cuando corras el instalador.
 
 Al final, el instalador te preguntará si deseas correr "ridik install". Debes escoger esa casilla y ejecutar el final del instalador para completar el proceso de instalar el Kit de Desarrollo, lo cual tomará algunos minutos más.
 
