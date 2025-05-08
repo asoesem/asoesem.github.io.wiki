@@ -7,4 +7,4 @@
 * [Soporte Figuras](soporte-figuras)
 * [Soporte Geogebra](soporte-geogebra)
 * [Soporte Diagramas Mermaid](soporte-mermaid)
-* [Cómo Ejecutar Blog Localmente]
+* [Cómo Ejecutar Blog Localmente](como-ejecutar-blog-localmente)
