@@ -44,4 +44,4 @@ A fin de poder subir los cambios que realices al sitio web, necesitarás Github 
 
 Cuando Github Desktop corra te va a pedir tus credenciales de Github y una vez adentro, te va a preguntar cuál repositorio de código deseas descargar. Escoge el repositorio de asoesem de entre la lista de repositorios para ser clonado localmente en tu computadora.
 
-
+Cuando Github Desktop te pregunte donde deseas clonar el repositorio, aseguráte de escoger una ruta lo más corta posible, idealmente que no tenga espacios en blanco en su nombre. Por ejemplo, el directorio "C:\CajaDeArena" es un buen lugar para clonar repositorios, por su nombre corto y sencillo.
