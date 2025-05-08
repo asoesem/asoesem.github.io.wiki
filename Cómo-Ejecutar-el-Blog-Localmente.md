@@ -10,7 +10,7 @@ Jekyll utiliza el lenguaje de programación [Ruby](https://www.ruby-lang.org/es/
 
 En el menú de descargas, asegúrate de descargar de la sección llamada "With DevKit" (con el kit de desarrollo). Además, verás archivos para diferentes tipos de procesadores (arm, x64, x86, etc). Si tienes un procesador Intel o similar de 64 bits, descarga el x64. Si tienes un procesador Intel, pero no estás seguro de si es de 64-bits, puedes descargar el x86. Descarga ARM solo si tu procesador es un ARM.
 
-Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar, las opciones predeterminadas funcionarán siempre que incluyan MSYS2 y MINGW (Lo comprenderás cuando el instalador te lo pregunte). Este componente del instalador contiene compiladores y otros programas necesarios para que Jekyll pueda compilar el sitio web.
+Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar, las opciones predeterminadas funcionarán siempre que incluyan `MSYS2` y `MINGW` (Lo comprenderás cuando el instalador te lo pregunte). Este componente del instalador contiene compiladores y otros programas necesarios para que Jekyll pueda compilar el sitio web.
 
 
 
