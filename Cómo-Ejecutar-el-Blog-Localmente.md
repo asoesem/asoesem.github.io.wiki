@@ -1,28 +1,35 @@
-El blog corre utilizando un programa llamado [Jekyll](https://jekyllrb.com), que es el que se encarga de compilar todos los artículos y convertirlos a HTML.
+El blog de ASOESEM corre sobre una plataforma llamada [Jekyll](https://jekyllrb.com). 
 
-Como lo más probable es que la mayoría de nuestros usuarios usen Windows, esta guía está escrita para ellos.
+Para explicarlo de una forma sencilla, Jekyll es una especie de compilador que toma toda la información de configuración del sitio web, además de los artículos escritos en markdown y crea una versión del sitio en páginas HTML. Estas páginas pueden ser subidas luego a un servidor de Internet para ser servidas a los usuarios alrededor del mundo.
+
+Actualmente Github se responsabiliza del proceso de compilar y desplegar el sitio web en los servidores de Github. No obstante, es perfectamente posible correr el sitio web localmente por medio de descargar las herramientas de compilación de Jekyll.
+
+Esta guía explica como conseguirlo en Windows.
 
 # Instalar Ruby
 
-Jekyll utiliza el lenguaje de programación [Ruby](https://www.ruby-lang.org/es/), así que el primer paso será descargar los instaladores e instalar el motor de Ruby.
+Jekyll está implementando en el lenguaje de programación [Ruby](https://www.ruby-lang.org/es/). Así que el primer paso consiste en descargar los instaladores de Ruby.
 
 [Descargar instalador de Ruby](https://rubyinstaller.org)
 
-La version recomendada es la 3.1.x.
+La version recomendada es la 3.1.x. With DevKit
 
-En el menú de descargas, asegúrate de descargar de la sección llamada "With DevKit" (con el kit de desarrollo). Además, verás archivos para diferentes tipos de procesadores (arm, x64, x86, etc). Si tienes un procesador Intel o similar de 64 bits, descarga el x64. Si tienes un procesador Intel, pero no estás seguro de si es de 64-bits, puedes descargar el x86. Descarga ARM solo si tu procesador es un ARM.
+En el menú de descargas, asegúrate de descargar de la sección llamada "With DevKit" (con el kit de desarrollo). El Kit de Desarrollo contiene compiladores adicionales para algunos paquetes especiales que usa Jekyll en blog de ASOESEM.
 
-Asegúrate de escoger todas las casillas cuando el instalador te pregunte qué deseas instalar.
+En la lista de instaladores verás archivos para diferentes tipos de procesadores (arm, x64, x86, etc). Es muy probable que tengas un procesador Intel o similar de 64 bits, entonces descarga el archivo que termina en x64.
 
-Al final, el instalador te preguntará si deseas correr "ridik install". Debes escoger esa casilla y ejecutar el final del instalador.
+Asegúrate de marcar todas las componentes de instalación cuando corras el instalador.
 
-Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar, las opciones predeterminadas funcionarán siempre que incluyan `MSYS2` y `MINGW` (Lo comprenderás cuando el instalador te lo pregunte). Este componente del instalador contiene compiladores y otros programas necesarios para que Jekyll pueda compilar el sitio web.
+Al final, el instalador te preguntará si deseas correr "ridik install". Debes escoger esa casilla y ejecutar el final del instalador para completar el proceso de instalar el Kit de Desarrollo, lo cual tomará algunos minutos más.
+
+Cuando el instalador te pregunte cuáles opciones del kit de desarrollo instalar (`MSYS2` y `MINGW`), simplemente oprime entrada.
 
 # Instalar Jekyll
 
 Cuando el instalador termine, busca en el menú de Windows por un programa llamado CMD o Línea de Comandos del Sistema. Simplemente abre el menu de Windows y escribe `cmd` para localizar el programa. Abre dicho programa y escribe el siguiente comando en la línea de comandos para instalar Jekyll:
 
 ```text
+ridk enable
 gem install jekyll bundler
 ```
 
@@ -67,11 +74,12 @@ cd C:\repositorios\asoesem.github.io
 El comando `cd` significa "cambiar directorio". Una vez ubicados en el directorio en donde está el código del sitio web, debes correr el siguiente comando para construir el sitio la primera vez:
 
 ```
-ridk enable
 bundle install
 ```
 
-Este comando instalará los componentes especiales de jekyll que el sitio de la asoesem está usando, como el soporte de APA, el soporte para figuras, y algunos otros.
+Este comando instalará los componentes especiales de jekyll que el sitio de la asoesem está usando, como el soporte de APA, el soporte para figuras, y algunos otros. Solo necesitarás correrlo la primera vez.
+
+## Ejecutar el Sitio Web
 
 Una vez que este comando haya completado la configuración inicial del sitio web, podrás ejecutar un servidor con el sitio web localmente mediante correr el siguiente comando:
 
