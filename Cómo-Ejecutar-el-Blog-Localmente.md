@@ -42,4 +42,6 @@ A fin de poder subir los cambios que realices al sitio web, necesitarás Github 
 
 [Descargar Github Desktop](https://desktop.github.com/download/)
 
+Cuando Github Desktop corra te va a pedir tus credenciales de Github y una vez adentro, te va a preguntar cuál repositorio de código deseas descargar. Escoge el repositorio de asoesem de entre la lista de repositorios para ser clonado localmente en tu computadora.
+
 
