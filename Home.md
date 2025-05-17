@@ -4,6 +4,7 @@
 * [Crear Nuevo Artículo](crear-nuevo-artículo)
 * [Soporte LaTeX](soporte-latex)
 * [Referencias APA](referencias-apa)
+* [Soporte Bloques Matemáticos](soporte-bloques-matemáticos)
 * [Soporte Figuras](soporte-figuras)
 * [Soporte Geogebra](soporte-geogebra)
 * [Soporte Diagramas Mermaid](soporte-mermaid)
